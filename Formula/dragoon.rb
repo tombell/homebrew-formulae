@@ -3,8 +3,8 @@ class Dragoon < Formula
   homepage "https://github.com/tombell/dragoon"
 
   url "https://github.com/tombell/dragoon.git",
-      tag:      "v0.1.0",
-      revision: "a558ab1ec15df8f459f442f2d87fc65b7e02ce30"
+      tag:      "v0.1.1",
+      revision: "14d669ea0d9b1b92f3e551b53c2c3189f0bef6e1"
   head "https://github.com/tombell/dragoon.git", branch: "main"
 
   depends_on "go" => :build
